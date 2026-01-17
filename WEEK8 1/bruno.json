@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "WEEK8 1",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

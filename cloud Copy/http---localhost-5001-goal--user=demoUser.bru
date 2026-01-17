@@ -1,0 +1,19 @@
+meta {
+  name: http://localhost:5001/goal/?user=demoUser
+  type: http
+  seq: 4
+}
+
+get {
+  url: http://localhost:5001/goal/?user=demoUser
+  body: none
+  auth: inherit
+}
+
+params:query {
+  user: demoUser
+}
+
+settings {
+  encodeUrl: true
+}

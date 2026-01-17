@@ -1,0 +1,8 @@
+# secrets
+.env
+
+# node modules (ถ้ามี)
+node_modules/
+
+# Bruno local settings
+*.local.bru

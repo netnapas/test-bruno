@@ -1,0 +1,24 @@
+meta {
+  name: http://localhost:5001/api/products/{id}
+  type: http
+  seq: 3
+}
+
+put {
+  url: http://localhost:5001/api/products/{id}
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "name": "Updated Product Name",
+    "description": "Updated description",
+    "price": 29.99,
+    "quantity": 50
+  }
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,29 @@
+meta {
+  name: http://localhost:8000/create-tds
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:8000/create-ph
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "date": "2025-07-11T00:00:00Z",
+    "data": 500,
+    "beforeAfterTreatmentID": 1,
+    "environmentID": 1,
+    "parameterID": 7,
+    "standardID": 1,
+    "unitID": 1,
+    "employeeID": 1,
+    "note": "Note"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

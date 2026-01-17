@@ -1,0 +1,23 @@
+meta {
+  name: http://localhost:5000/api/drink
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost/api/drink
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "user": "demoUser",
+    "date": "2025-05-12",
+    "amount_ml": 500
+  }
+}
+
+settings {
+  encodeUrl: true
+}

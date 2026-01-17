@@ -1,0 +1,28 @@
+meta {
+  name: http://localhost:8000/create-promotion
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:8000/create-promotion
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "PromotionName": "Summer Sale",
+    "PromotionCode": "SUMMER2026",
+    "DiscountPercentage": 15.0,
+    "ValidFrom": "2024-06-01T00:00:00Z",
+    "ValidUntil": "2024-09-01T00:00:00Z",
+    "Minimum_Price": 1000.0,
+    "PromotionStatusID": 2
+  }
+  
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "cloud Copy",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

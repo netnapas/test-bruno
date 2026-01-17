@@ -1,0 +1,19 @@
+meta {
+  name: http://localhost:5001/api/history
+  type: http
+  seq: 1
+}
+
+get {
+  url: http://localhost/api/history?user=demoUser
+  body: none
+  auth: inherit
+}
+
+params:query {
+  user: demoUser
+}
+
+settings {
+  encodeUrl: true
+}

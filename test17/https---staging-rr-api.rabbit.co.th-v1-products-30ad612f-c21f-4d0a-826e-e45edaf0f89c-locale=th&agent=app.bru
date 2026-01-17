@@ -1,0 +1,33 @@
+meta {
+  name: https://staging-rr-api.rabbit.co.th/v1/products/30ad612f-c21f-4d0a-826e-e45edaf0f89c?locale=th&agent=app
+  type: http
+  seq: 1
+}
+
+get {
+  url: https://staging-rr-api.rabbit.co.th/v1/products/30ad612f-c21f-4d0a-826e-e45edaf0f89c?locale=th&agent=app
+  body: none
+  auth: bearer
+}
+
+params:query {
+  locale: th
+  agent: app
+}
+
+headers {
+  Authorization: Bearer {TOKEN}
+}
+
+auth:bearer {
+  token: {{process.env.TOKEN}}
+}
+
+settings {
+  encodeUrl: true
+}
+
+docs {
+  Generated from cURL: curl --location 'https://staging-rr-api.rabbit.co.th/v1/products/30ad612f-c21f-4d0a-826e-e45edaf0f89c?locale=th&agent=app' \
+  --header 'Authorization: Bearer {TOKEN}'
+}

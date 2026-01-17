@@ -1,0 +1,26 @@
+meta {
+  name: http://localhost/recommend
+  type: http
+  seq: 5
+}
+
+post {
+  url: http://localhost/recommend/
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "weight": 70,
+    "age": 30,
+    "gender": "male",
+    "temperature": 32,
+    "humidity": 25
+  }
+  
+}
+
+settings {
+  encodeUrl: true
+}

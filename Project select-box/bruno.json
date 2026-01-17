@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "Project select-box",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

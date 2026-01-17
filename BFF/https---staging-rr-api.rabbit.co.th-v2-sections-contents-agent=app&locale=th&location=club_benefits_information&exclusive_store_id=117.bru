@@ -1,0 +1,33 @@
+meta {
+  name: https://staging-rr-api.rabbit.co.th/v2/sections/contents?agent=app&locale=th&location=club_benefits_information&exclusive_store_id=117
+  type: http
+  seq: 1
+}
+
+get {
+  url: https://staging-rr-api.rabbit.co.th/v2/sections/contents?agent=app&locale=th&location=club_benefits_information&exclusive_store_id=117
+  body: none
+  auth: inherit
+}
+
+params:query {
+  agent: app
+  locale: th
+  location: club_benefits_information
+  exclusive_store_id: 117
+}
+
+headers {
+  x-request-id: 61851b1b-1827-4ce4-b8b0-85a962ae8954
+  Authorization: {{vault:bearer-token}}
+}
+
+settings {
+  encodeUrl: true
+}
+
+docs {
+  Generated from cURL: curl --location 'https://staging-rr-api.rabbit.co.th/v2/sections/contents?agent=app&locale=th&location=club_benefits_information&exclusive_store_id=117' \
+  --header 'x-request-id: 61851b1b-1827-4ce4-b8b0-85a962ae8954' \
+  --header 'Authorization: {{vault:bearer-token}}'
+}

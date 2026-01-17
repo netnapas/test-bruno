@@ -1,0 +1,21 @@
+meta {
+  name: http://localhost:5001/api/users/1
+  type: http
+  seq: 3
+}
+
+put {
+  url: http://localhost:5001/api/users/1
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "name": "gift"
+  }
+}
+
+settings {
+  encodeUrl: true
+}
